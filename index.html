@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegant Jewelry - Timeless Pieces</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Elegant Jewelry</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Discover Timeless Elegance</h1>
+            <p>Explore our exquisite collection of fine jewelry, crafted with precision and passion.</p>
+            <a href="#products" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <section class="products" id="products">
+        <h2>Featured Collections</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="image.png" alt="Diamond Necklace">
+                <div class="product-info">
+                    <h3>Diamond Necklace</h3>
+                    <p>Elegant diamond necklace with intricate design.</p>
+                    <div class="price">$2,500</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="image.png" alt="Gold Earrings">
+                <div class="product-info">
+                    <h3>Gold Earrings</h3>
+                    <p>Stunning 18k gold earrings with emerald accents.</p>
+                    <div class="price">$850</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="image.png" alt="Pearl Bracelet">
+                <div class="product-info">
+                    <h3>Pearl Bracelet</h3>
+                    <p>Classic freshwater pearl bracelet on silver chain.</p>
+                    <div class="price">$320</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="image.png" alt="Sapphire Ring">
+                <div class="product-info">
+                    <h3>Sapphire Ring</h3>
+                    <p>Beautiful blue sapphire engagement ring in platinum.</p>
+                    <div class="price">$3,200</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="image.png" alt="Silver Pendant">
+                <div class="product-info">
+                    <h3>Silver Pendant</h3>
+                    <p>Delicate silver pendant with birthstone charm.</p>
+                    <div class="price">$150</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="image.png" alt="Ruby Brooch">
+                <div class="product-info">
+                    <h3>Ruby Brooch</h3>
+                    <p>Vintage-style ruby brooch with gold filigree.</p>
+                    <div class="price">$680</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Elegant Jewelry. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Simple mobile menu toggle
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
